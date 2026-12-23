@@ -60,13 +60,11 @@ an HTTP(S) origin for its storage and for the password hashing API.
 
 ## Pricing
 
-| Package | Price | What is included |
-| --- | --- | --- |
-| Basic | 6,000 EGP | One register: cashier with barcode, items, stock and the daily report |
-| Complete | 12,000 EGP | Purchases and suppliers, returns, customer credit, staff permissions, profit reports and CSV export |
-| Multi-branch | 20,000 EGP | Several branches with transfers, per-branch reports and priority support |
+**6,000 EGP** for one shop on one device: cashier with barcode, items, stock, purchases and
+suppliers, returns, customer credit, staff permissions, profit reports and CSV export, installed
+with a handover session. Bigger scopes (several branches, custom work) are quoted separately.
+The clean source template is sold separately for $19 ($49 with setup help).
 
-Installation and a handover session are included. The clean source template is sold separately for $19 ($49 with setup help).
 
 ## Licence
 
